@@ -1,0 +1,10 @@
+// Markdownlint rules for this repo, described in docs/conventions/Documentation guide.md section 5. Say why in a comment if a rule is turned off.
+// Repository-level settings for markdownlint-cli2. The linter reads this when run from the repo.
+{
+  "config": {
+    // Enable all built-in markdownlint rules unless explicitly disabled below.
+    "default": true,
+    // Do not enforce a maximum line length; Markdown viewers wrap lines automatically.
+    "MD013": false
+  }
+}

@@ -1,0 +1,12 @@
+# greatConventions
+
+Conventions for developers' everyday work, made for BI and data projects but usable for other kinds of development too. They are written for people and AI agents alike: link to them from a repository's README, `CLAUDE.md` or `AGENTS.md`, or copy them into it.
+
+| File | What it covers |
+| --- | --- |
+| [writing/Writing.md](writing/Writing.md) | How to write clear text: writing principles, page structure and diagrams with Mermaid. |
+| [writing/Documentation.md](writing/Documentation.md) | How to organize and maintain a repository's documentation, and how to check the Markdown. |
+| [git/Git.md](git/Git.md) | Branch names, branching strategies and commit messages. |
+| [.markdownlint-cli2.jsonc](.markdownlint-cli2.jsonc) | The markdownlint rules that `writing/Documentation.md` refers to. |
+
+The conventions are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may share and adapt them, also commercially, as long as you give credit. The full text is in [LICENSE](LICENSE).
