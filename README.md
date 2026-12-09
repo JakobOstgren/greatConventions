@@ -1,6 +1,6 @@
 # greatConventions
 
-Conventions for developers' everyday work, made for BI and data projects but usable for other kinds of development too. They are written for people and AI agents alike: link to them from a repository's README, `CLAUDE.md` or `AGENTS.md`, or copy them into it.
+Conventions for developers' everyday work, inspired by BI and data projects but usable for other kinds of development too. They are written for people and AI agents alike: link to them from a repository's README, `CLAUDE.md` or `AGENTS.md`, or copy them into it.
 
 | File | What it covers |
 | --- | --- |
