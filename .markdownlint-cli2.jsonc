@@ -1,4 +1,4 @@
-// Markdownlint rules for this repo, described in docs/conventions/Documentation guide.md section 5. Say why in a comment if a rule is turned off.
+// Markdownlint rules for this repo, described in section 5 of https://github.com/JakobOstgren/greatConventions/blob/main/writing/Documentation.md#5-checking-the-markdown. Say why in a comment if a rule is turned off.
 // Repository-level settings for markdownlint-cli2. The linter reads this when run from the repo.
 {
   "config": {
