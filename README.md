@@ -5,6 +5,7 @@ Conventions for developers' everyday work, inspired by BI and data projects but 
 | File | What it covers |
 | --- | --- |
 | [writing/Writing.md](writing/Writing.md) | How to write clear text: writing principles, page structure and diagrams with Mermaid. |
+| [writing/Tech briefs.md](writing/Tech%20briefs.md) | How to write a short brief that answers one question for a manager, a colleague or yourself. |
 | [writing/Documentation.md](writing/Documentation.md) | How to organize and maintain a repository's documentation, and how to check the Markdown. |
 | [git/Git.md](git/Git.md) | Branch names, branching strategies and commit messages. |
 | [code/Comments.md](code/Comments.md) | When and how to write comments in code, scripts and pipeline definitions. |
