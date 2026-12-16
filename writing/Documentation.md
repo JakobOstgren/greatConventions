@@ -29,6 +29,7 @@ Documentation has two homes, and each fact should live in only one of them. Othe
 - **`docs/`** holds everything that is not tied to a single folder: how the team works, architecture, onboarding, conventions, how-to guides and domain knowledge. Conventions live in `docs/conventions/`. If you are unsure, put it here.
 - **A folder README** says only what is in that folder: one or two sentences about what the folder is for, then a table of the files or subfolders with one line each. Azure DevOps and GitHub show the README when someone browses the folder, so it is the right place for a quick map. Link to `docs/` for anything longer.
 - **Plans are not documentation.** A plan, an idea or an open question is a work item in the repo's tracker, not a `TODO` in the code or a list in a document.
+- **A temporary plan may keep its own todo list** when the work spans several repositories or teams and the plan is retired afterwards, such as a migration handoff. List open items first, in the order they should be done, and completed items after them as history. Record what was done and where, such as a branch or commit, so that the history can be followed without the conversation it came from. When the work is done, move what is still true into the documentation and remove the plan.
 
 Do not put history, process descriptions or long explanations in a folder README. If a README would only say one thing, consider whether that sentence belongs in `docs/` or in the parent folder's README instead.
 
