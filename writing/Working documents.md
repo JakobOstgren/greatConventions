@@ -1,6 +1,6 @@
 # Working documents
 
-A working document supports work in progress, such as a migration handoff, and is removed when the work is done. Documentation describes how things are; a working document describes what is left to do and what has been done. Follow [Writing](Writing.md) for the text; this document says where a working document differs.
+A working document supports work in progress, such as a migration handoff. Documentation describes how things are; a working document describes what is left to do and what has been done. The aim is to close it eventually and have the documentation updated, but when and how is up to its owner. Follow [Writing](Writing.md) for the text; this document says where a working document differs.
 
 ## When to use one
 
@@ -8,10 +8,5 @@ A working document supports work in progress, such as a migration handoff, and i
 
 ## Content
 
-- **Start with the goal and what ends the work**, so that everyone knows when the document can be removed.
-- **List open items first**, in the order they should be done, and completed items after them as history.
+- **Start with the goal and what ends the work**, so that everyone knows when the document can be closed.
 - **Record what was done and where**, such as a branch or commit, so that the history can be followed without the conversation it came from.
-
-## When the work is done
-
-- **Move what is still true into the documentation**, then remove the working document.
