@@ -42,6 +42,7 @@ Name branches after [Conventional Branch](https://conventionalbranch.org/), a sh
 - **Use lower case.** Upper case is technically supported, but Windows + Git + branch casing differences can create confusing situations, and it causes problems with commands where you reference the branch name explicitly.
 - **Only letters a–z, digits and hyphens.** No spaces, underscores or other special characters, and no å, ä, ö. Dots are allowed only for version numbers.
 - **One hyphen between words.** No double hyphens, and no hyphen at the start or end.
+- **Leave the repository name out.** The branch already lives in the repository, so `feature/release-variables`, not `feature/example-sales-pipeline-release-variables`.
 
 ### 1.3 Examples
 
