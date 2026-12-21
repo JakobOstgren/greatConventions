@@ -37,6 +37,7 @@ Do not put history, process descriptions or long explanations in a folder README
 
 - **A change is not done until the documentation matches it**, in the same pull request as the code, whether a person or an AI agent made the change.
 - **Rewrite or remove what has become outdated.** A document that only grows with new additions becomes misleading.
+- **Record a decision by updating the documentation it changes**, not by adding it to a decision log. The documentation says what applies now, and the pull request and git history say when and why it changed. If the reason matters to the next reader, write it in a sentence next to what it explains. See [Decision logs](Decision%20logs.md) for when a log is worth keeping for a while.
 - **A new, moved or removed document** gets its line in the README that maps it.
 
 ## 5. Checking the Markdown

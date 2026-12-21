@@ -5,6 +5,7 @@ A working document supports work in progress, such as a migration handoff. Docum
 ## When to use one
 
 - **Use one when the work needs a shared overview**, such as when it spans several repositories or teams. If the team tracks its work in a tool such as Azure DevOps or Planner, link to the items there instead of copying them.
+- **A decision log is a special case.** Read [Decision logs](Decision%20logs.md) before you start one.
 
 ## Content
 

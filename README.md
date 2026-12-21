@@ -8,6 +8,7 @@ Conventions for developers' everyday work, inspired by BI and data projects but 
 | [writing/Tech briefs.md](writing/Tech%20briefs.md) | How to write a short brief that answers one question for a manager, a colleague or yourself. |
 | [writing/Documentation.md](writing/Documentation.md) | How to organize and maintain a repository's documentation, and how to check the Markdown. |
 | [writing/Working documents.md](writing/Working%20documents.md) | How to write a temporary document that supports work in progress, such as a migration handoff. |
+| [writing/Decision logs.md](writing/Decision%20logs.md) | Why to avoid a decision log, and how to keep and close one when it is worth it. |
 | [git/Git.md](git/Git.md) | Branch names, branching strategies and commit messages. |
 | [code/Comments.md](code/Comments.md) | When and how to write comments in code, scripts and pipeline definitions. |
 | [.markdownlint-cli2.jsonc](.markdownlint-cli2.jsonc) | The markdownlint rules that `writing/Documentation.md` refers to. |
