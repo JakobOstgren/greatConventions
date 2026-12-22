@@ -44,7 +44,7 @@ Do not put history, process descriptions or long explanations in a folder README
 
 [markdownlint](https://github.com/DavidAnson/markdownlint) checks Markdown files for common style and syntax issues. In VS Code, install the [markdownlint extension](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint) by David Anson from the **Extensions** view (`Ctrl+Shift+X`). It shows the warnings in the file you have open and in the **Problems** panel.
 
-The repo's `.markdownlint-cli2.jsonc` in the root holds the rules, and the extension reads it, so everyone gets the same rules without changing their personal VS Code settings. Every rule is on except MD013, which checks line length and conflicts with one line per paragraph (section 1). If another rule should be turned off, change the configuration and say why in a comment there. Fix the warnings before you commit.
+The repo's `.markdownlint-cli2.jsonc` in the root holds the rules, and the extension reads it, so everyone gets the same rules without changing their personal VS Code settings. Every rule is on except MD013, which checks line length and conflicts with one line per paragraph in [section 1](#1-language-and-format). If another rule should be turned off, change the configuration and say why in a comment there. Fix the warnings before you commit.
 
 To check every Markdown file at once, run [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) from the repo root. It needs Node.js. People use the extension; AI agents, which do not see its warnings, run this command before they commit Markdown:
 
