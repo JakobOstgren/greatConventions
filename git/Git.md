@@ -27,15 +27,15 @@ Name branches after [Conventional Branch](https://conventionalbranch.org/), a sh
 ```
 
 - **type** says why the branch exists:
-  - `feature/` — new functionality (a new table, measure, report page, pipeline, command).
+  - `feature/` — new functionality, such as a new table, measure, report page, pipeline or command.
   - `fix/` — a bug fix.
   - `hotfix/` — an urgent fix that has to go to production right away.
   - `release/` — preparing a release, named by version, e.g. `release/v1.2.0`.
   - `chore/` — maintenance: dependencies, config, documentation.
 - **short-description** is 2–5 words that say what the branch does.
-- **No work item id.** Commits link to the work item instead (section 3), which keeps branch names short.
+- **No work item id.** Commits link to the work item instead, as [section 3](#3-commits) describes, which keeps branch names short.
 
-`main` (and `develop` or `dev`, if the repo has one) takes no prefix.
+Long-lived branches such as `main`, and `develop` or `dev` if the repo has one, keep their plain names. The format applies only to the short-lived branches you create for a change.
 
 ### 1.2 Guidelines
 
@@ -97,7 +97,7 @@ Write commit messages after [Conventional Commits](https://www.conventionalcommi
 Refs: #123
 ```
 
-- **type** says what kind of change it is: `feat` (new functionality), `fix` (a bug fix), `docs`, `test`, `refactor` (no change in behavior), `build` (build system, dependencies, pipelines) or `chore` (other maintenance).
+- **type** says what kind of change it is: `feat` for new functionality, `fix` for a bug fix, `docs`, `test`, `refactor` for a change that keeps the behavior, `build` for the build system, dependencies and pipelines, or `chore` for other maintenance.
 - **scope** is optional: the area, folder or command the change touches, e.g. `gold`, `pipeline`, `refs`.
 - **summary** says what the commit does.
 

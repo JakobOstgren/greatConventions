@@ -11,6 +11,7 @@ Conventions for developers' everyday work, inspired by BI and data projects but 
 | [writing/Decision logs.md](writing/Decision%20logs.md) | Why to avoid a decision log, and how to keep and close one when it is worth it. |
 | [git/Git.md](git/Git.md) | Branch names, branching strategies and commit messages. |
 | [code/Comments.md](code/Comments.md) | When and how to write comments in code, scripts and pipeline definitions. |
+| [TODO.md](TODO.md) | What is decided or being considered, but not done yet. |
 | [.markdownlint-cli2.jsonc](.markdownlint-cli2.jsonc) | The markdownlint rules that `writing/Documentation.md` refers to. |
 
 The conventions are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may share and adapt them, also commercially, as long as you give credit. The full text is in [LICENSE](LICENSE).
