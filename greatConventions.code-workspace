@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{ "path": "." }
+	],
+	"settings": {
+		"powershell.cwd": "greatConventions"
+	},
+	"extensions": {
+		"recommendations": [
+			"davidanson.vscode-markdownlint",
+			"streetsidesoftware.code-spell-checker",
+			"streetsidesoftware.code-spell-checker-swedish"
+		]
+	}
+}
