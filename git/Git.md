@@ -35,7 +35,7 @@ Name branches after [Conventional Branch](https://conventionalbranch.org/), a sh
 - **short-description** is 2–5 words that say what the branch does.
 - **No work item id.** Commits link to the work item instead, as [section 3](#3-commits) describes, which keeps branch names short.
 
-`main` takes no prefix, and neither does `develop` or `dev` if the repo has one.
+Long-lived branches such as `main`, and `develop` or `dev` if the repo has one, keep their plain names. The format applies only to the short-lived branches you create for a change.
 
 ### 1.2 Guidelines
 
