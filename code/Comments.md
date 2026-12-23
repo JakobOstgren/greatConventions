@@ -28,12 +28,12 @@ Each explanation lives in one place, as for [documentation](../writing/Documenta
 
 - **Link to the docs when the reason needs more than one or two lines or applies in more than one place.** The comment says what is unusual and links to the section that explains it. Ten pipelines that pin the same tool get ten one-line comments and one explanation.
 - **Link to the source for external facts.** A bug, a breaking change or a limit in a tool is explained by its issue, release note or reference page. Link to it instead of retelling it.
-- **Keep history in the commit message.** Describe how the code works now, not how it got there ("we used to …", "changed from X because …").
+- **Keep history in the commit message.** Describe how the code works now, not how it got there, with phrases such as "we used to …" or "changed from X because …".
 - **Track plans in the work item tracker.** A temporary workaround or a `TODO` links to the work item that will remove it, instead of describing the plan or a date.
 
 ## 3. How to write a comment
 
-- **Keep it to one or two lines.** If you need more, the explanation belongs in the docs ([section 2](#2-where-the-explanation-lives)).
+- **Keep it to one or two lines.** If you need more, the explanation belongs in the docs, as [section 2](#2-where-the-explanation-lives) describes.
 - **Do not repeat values from the code.** A comment such as "0.297.2 is >= 0.248 and < 1.0.0" goes stale the next time someone changes the version, and the code already shows it.
 - **Write for the next reader, not the reviewer.** Leave out traces of the change or the conversation behind it, such as "now", "new" or "as discussed".
 - **Change or remove a comment in the same change as its code.** A wrong comment is worse than none.
