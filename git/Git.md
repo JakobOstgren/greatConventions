@@ -107,7 +107,7 @@ Refs: #123
 - **Explain why in the body** when the summary is not enough. The diff shows what changed; the message is the only place that can say why.
 - **One logical change per commit.** Split unrelated changes into separate commits.
 - **Link the work item with a footer**: `Refs: #123`. Keep the id out of the summary line. Azure Boards and GitHub link a commit to the work item when its message mentions `#` and the id.
-- **Leave out AI attribution.** An AI agent does not add a co-author line such as `Co-Authored-By`, or any other tool attribution, to a commit message unless the user explicitly asks for it.
+- **Leave out AI attribution.** An AI agent does not add a co-author line such as `Co-Authored-By`, a "Generated with" line or any other tool attribution to a commit message, pull request or review comment unless the user explicitly asks for it.
 
 ### 3.3 Examples
 
